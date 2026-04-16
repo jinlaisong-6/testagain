@@ -1,0 +1,177 @@
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  width: 100%;
+  background: #0a0e27;
+}
+
+#center {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  place-content: center;
+  place-items: center;
+  flex-grow: 1;
+  padding: 40px 20px;
+}
+
+#center > div:first-child {
+  text-align: center;
+}
+
+#center h1 {
+  margin: 0 0 10px 0;
+  font-size: 32px;
+  color: var(--accent);
+  font-family: 'Courier New', monospace;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+#center p {
+  margin: 0;
+  color: var(--accent);
+  font-size: 16px;
+  font-family: 'Courier New', monospace;
+  opacity: 0.8;
+}
+
+.calculator-container {
+  background: var(--accent-bg);
+  border: 2px solid var(--accent-border);
+  border-radius: 0;
+  padding: 40px;
+  max-width: 400px;
+  width: 100%;
+  box-shadow: 0 0 20px rgba(0, 255, 65, 0.3), inset 0 0 20px rgba(0, 255, 65, 0.05);
+  font-family: 'Courier New', monospace;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.input-group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--accent);
+  font-family: 'Courier New', monospace;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.input-group input {
+  padding: 12px;
+  border: 2px solid var(--accent);
+  border-radius: 0;
+  background: rgba(5, 26, 8, 0.8);
+  color: var(--accent);
+  font-size: 16px;
+  font-family: 'Courier New', monospace;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.input-group input::placeholder {
+  color: var(--accent);
+  opacity: 0.5;
+}
+
+.input-group input:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 15px rgba(0, 255, 65, 0.4), inset 0 0 10px rgba(0, 255, 65, 0.1);
+}
+
+.button-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.calculate-btn,
+.reset-btn {
+  flex: 1;
+  padding: 12px 16px;
+  border: 2px solid var(--accent);
+  border-radius: 0;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-family: 'Courier New', monospace;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.calculate-btn {
+  background: transparent;
+  color: var(--accent);
+  box-shadow: 0 0 10px rgba(0, 255, 65, 0.3);
+}
+
+.calculate-btn:hover {
+  background: var(--accent);
+  color: #0a0e27;
+  box-shadow: 0 0 20px rgba(0, 255, 65, 0.6), inset 0 0 10px rgba(0, 255, 65, 0.3);
+  transform: none;
+}
+
+.calculate-btn:active {
+  transform: scale(0.98);
+}
+
+.reset-btn {
+  background: transparent;
+  color: var(--accent);
+  border: 2px solid var(--accent);
+  opacity: 0.7;
+}
+
+.reset-btn:hover {
+  opacity: 1;
+  background: transparent;
+  box-shadow: 0 0 10px rgba(0, 255, 65, 0.5);
+}
+
+.result {
+  padding: 20px;
+  background: rgba(0, 255, 65, 0.05);
+  border: 2px solid var(--accent);
+  border-radius: 0;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(0, 255, 65, 0.2), inset 0 0 10px rgba(0, 255, 65, 0.05);
+}
+
+.result h2 {
+  margin: 0 0 10px 0;
+  font-size: 12px;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 600;
+}
+
+.result p {
+  margin: 0;
+  font-size: 18px;
+  color: var(--accent);
+}
+
+.result strong {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+@media (max-width: 1024px) {
+  #center h1 {
+    font-size: 24px;
+  }
+
+  .calculator-container {
+    padding: 30px;
+  }
+}
